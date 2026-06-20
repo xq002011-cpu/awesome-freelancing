@@ -16,6 +16,7 @@
 ## Blogs
 - [Double Your Freelancing](https://doubleyourfreelancing.com/) - Practical advice to grow your business.
 - [Austin L. Church](https://austinlchurch.com/) - Useful tips and advice on Freelancing.
+- [One Person Company](https://onepersoncompany.com/) - 317 actionable skill guides, an SEO playbook, and AI tool comparisons for solo founders and freelancers.
 
 
 ## Books
